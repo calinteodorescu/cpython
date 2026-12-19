@@ -174,3 +174,4 @@ Python/frozen_modules/MANIFEST
 /.claude/
 CLAUDE.local.md
 /PCbuild/.contextkeeper/.git-branches
+/PCbuild/3.14.9
